@@ -1,6 +1,6 @@
 {
   "name": "LeryEnv",
-  "description": "V1.0.0 - An offline-first, AI-powered English vocabulary training app.",
+  "description": "V1.0.0 , AI-powered English vocabulary training app.",
   "requestFramePermissions": [
     "microphone"
   ]
